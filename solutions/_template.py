@@ -1,3 +1,9 @@
+'''
+Advent of Code 2026
+Day 1: Dusty Shed
+https://adventofcode.com/2026/day/1
+'''
+
 from aocd import get_data
 
 EXAMPLE = """\
@@ -7,7 +13,7 @@ paste the example from the puzzle here
 def part1(data: str):
     pass
 
-def part2(data:str):
+def part2(data: str):
     pass
 
 def test_part1():

@@ -1,3 +1,9 @@
+'''
+Advent of Code 2026
+Day 1: Dusty Shed
+https://adventofcode.com/2026/day/1
+'''
+
 from aocd import get_data
 
 EXAMPLE = """\
